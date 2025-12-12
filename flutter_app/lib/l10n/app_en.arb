@@ -1,0 +1,349 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Mini Ecommerce",
+
+  "home": "Home",
+  "categories": "Categories",
+  "cart": "Cart",
+  "wishlist": "Wishlist",
+  "profile": "Profile",
+
+  "search": "Search",
+  "searchProducts": "Search products...",
+  "searchHint": "Search for products",
+
+  "brands": "Brands",
+  "popularProducts": "Popular Products",
+  "seeAll": "See All",
+  "noProductsAvailable": "No products available",
+
+  "summerSale": "Summer Sale",
+  "upTo40Off": "Up to 40% Off",
+  "newArrivals": "New Arrivals",
+  "checkOutLatest": "Check out the latest",
+  "freeShipping": "Free Shipping",
+  "onOrdersOver50": "On orders over $50",
+  "shopNow": "Shop Now",
+
+  "electronics": "Electronics",
+  "fashion": "Fashion",
+  "homeCategory": "Home",
+  "beauty": "Beauty",
+  "sports": "Sports",
+  "books": "Books",
+
+  "addToCart": "Add to Cart",
+  "addedToCart": "Added to cart",
+  "viewCart": "View Cart",
+  "outOfStock": "Out of Stock",
+  "inStock": "In Stock",
+  "onlyLeftInStock": "Only {count} left",
+  "@onlyLeftInStock": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lowStock": "Low Stock",
+
+  "price": "Price",
+  "quantity": "Quantity",
+  "qtyLabel": "Qty: {count}",
+  "@qtyLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "total": "Total",
+  "subtotal": "Subtotal",
+  "tax": "Tax",
+  "taxAmount": "Tax ({rate}%)",
+  "@taxAmount": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "shipping": "Shipping",
+  "free": "Free",
+  "each": "each",
+  "discount": "Discount",
+  "enterCouponCode": "Enter coupon code",
+  "apply": "Apply",
+  "couponAppliedSavings": "Coupon applied! You save ${amount}",
+  "@couponAppliedSavings": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "pleaseEnterCouponCode": "Please enter a coupon code",
+  "invalidCouponCode": "Invalid coupon code",
+
+  "emptyCart": "Your cart is empty",
+  "emptyCartDescription": "Add some products to your cart to see them here",
+  "startShopping": "Start Shopping",
+  "clearCart": "Clear Cart",
+  "clearCartConfirm": "Are you sure you want to clear your cart?",
+  "checkout": "Checkout",
+  "proceedToCheckout": "Proceed to Checkout",
+  "placeOrder": "Place Order",
+  "orderPlaced": "Order Placed!",
+  "orderPlacedSuccess": "Order #{id} placed successfully!",
+  "@orderPlacedSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+
+  "shippingAddress": "Shipping Address",
+  "enterShippingDetails": "Enter your shipping details",
+  "fullName": "Full Name",
+  "streetAddress": "Street Address",
+  "city": "City",
+  "zipCode": "ZIP Code",
+  "phoneNumber": "Phone Number",
+  "paymentMethod": "Payment Method",
+  "selectPaymentMethod": "Select your preferred payment method",
+  "creditDebitCard": "Credit/Debit Card",
+  "visaMastercard": "Visa, Mastercard, Amex",
+  "paypal": "PayPal",
+  "payWithPaypal": "Pay with your PayPal account",
+  "cashOnDelivery": "Cash on Delivery",
+  "payWhenReceive": "Pay when you receive",
+  "cardDetails": "Card Details",
+  "demoMode": "Demo mode - no real payment processing",
+  "orderReview": "Order Review",
+  "reviewOrderBefore": "Please review your order before placing",
+  "orderItems": "Order Items ({count})",
+  "@orderItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "continueBtn": "Continue",
+  "back": "Back",
+
+  "myOrders": "My Orders",
+  "noOrdersYet": "No Orders Yet",
+  "orderHistoryAppearHere": "Your order history will appear here once you make your first purchase.",
+  "order": "Order",
+  "orderNumber": "Order #{id}",
+  "@orderNumber": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "items": "{count} item(s)",
+  "@items": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "customer": "Customer",
+  "user": "User",
+  "unknown": "Unknown",
+  "confirmed": "Confirmed",
+  "pending": "Pending",
+  "cancelled": "Cancelled",
+  "delivered": "Delivered",
+  "shipped": "Shipped",
+
+  "emptyWishlist": "Your wishlist is empty",
+  "emptyWishlistDescription": "Save items you like by tapping the heart icon on any product.",
+  "browseProducts": "Browse Products",
+  "clearWishlist": "Clear Wishlist",
+  "clearWishlistConfirm": "Are you sure you want to remove all items from your wishlist?",
+  "addedToWishlist": "Added to wishlist",
+  "removedFromWishlist": "Removed from wishlist",
+  "saveYourFavorites": "Save Your Favorites",
+  "signInToSaveItems": "Sign in to save items you love and access them anytime.",
+  "clearAll": "Clear All",
+  "wishlistCount": "Wishlist ({count})",
+  "@wishlistCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+
+  "signIn": "Sign In",
+  "signUp": "Sign Up",
+  "signOut": "Sign Out",
+  "signInToContinue": "Sign in to continue",
+  "signUpToGetStarted": "Sign up to get started",
+  "createAccount": "Create Account",
+  "dontHaveAccount": "Don't have an account?",
+  "alreadyHaveAccount": "Already have an account?",
+  "browseAsGuest": "Browse as Guest",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "pleaseEnterEmail": "Please enter your email",
+  "pleaseEnterValidEmail": "Please enter a valid email",
+  "pleaseEnterPassword": "Please enter your password",
+  "pleaseConfirmPassword": "Please confirm your password",
+  "passwordMinLength": "Password must be at least 6 characters",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "signOutConfirm": "Are you sure you want to sign out?",
+  "welcome": "Welcome to Mini Ecommerce",
+  "signInDescription": "Sign in to track orders, save favorites, and more.",
+  "welcomeMessage": "Welcome! Your account has been created.",
+  "accountCreated": "Account created! Please sign in.",
+
+  "settings": "Settings",
+  "darkMode": "Dark Mode",
+  "on": "On",
+  "off": "Off",
+  "notifications": "Notifications",
+  "manageNotifications": "Manage notification settings",
+  "language": "Language",
+  "english": "English",
+  "arabic": "Arabic",
+
+  "shopping": "Shopping",
+  "trackManageOrders": "Track and manage your orders",
+  "savedItems": "Your saved items",
+  "addresses": "Addresses",
+  "manageAddresses": "Manage delivery addresses",
+
+  "admin": "Admin",
+  "adminPanel": "Admin Panel",
+  "manageProductsOrders": "Manage products and orders",
+  "addProduct": "Add Product",
+  "allOrders": "All Orders",
+  "lowStockAlerts": "Low Stock",
+  "productName": "Product Name",
+  "description": "Description",
+  "stock": "Stock",
+  "imageUrl": "Image URL",
+  "productAdded": "Product \"{name}\" added successfully!",
+  "@productAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "allProductsWellStocked": "All products are well stocked!",
+  "noOrdersYetAdmin": "No orders yet",
+
+  "support": "Support",
+  "helpSupport": "Help & Support",
+  "getHelp": "Get help with your account",
+  "termsConditions": "Terms & Conditions",
+  "privacyPolicy": "Privacy Policy",
+  "version": "Version",
+
+  "comingSoon": "Coming soon!",
+  "notificationsComingSoon": "Notifications coming soon!",
+  "addressesComingSoon": "Addresses coming soon!",
+  "languageComingSoon": "Language settings coming soon!",
+  "helpComingSoon": "Help center coming soon!",
+  "editProfileComingSoon": "Edit profile coming soon!",
+
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "clear": "Clear",
+  "delete": "Delete",
+  "save": "Save",
+  "edit": "Edit",
+  "done": "Done",
+  "ok": "OK",
+  "yes": "Yes",
+  "no": "No",
+  "error": "Error",
+  "success": "Success",
+  "warning": "Warning",
+  "info": "Info",
+  "retry": "Retry",
+  "loading": "Loading...",
+
+  "productDetails": "Product Details",
+  "reviews": "{count} reviews",
+  "@reviews": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readMore": "Read more",
+  "showLess": "Show less",
+  "noDescription": "No description available.",
+  "off20": "20% OFF",
+
+  "pageNotFound": "Page not found",
+  "goHome": "Go Home",
+  "goBack": "Go Back",
+  "productNotFound": "Product not found",
+  "filters": "Filters",
+  "reset": "Reset",
+  "priceRange": "Price Range",
+  "inStockOnly": "In Stock Only",
+  "noProductsFound": "No products found",
+  "tryAdjustingFilters": "Try adjusting your filters or search term",
+  "clearFilters": "Clear Filters",
+  "checkBackLater": "Check back later for new products",
+  "productsCount": "{count} products",
+  "@productsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stockLeft": "{stock} left",
+  "@stockLeft": {
+    "placeholders": {
+      "stock": {
+        "type": "int"
+      }
+    }
+  },
+
+  "required": "Required",
+  "pleaseEnterName": "Please enter your name",
+  "pleaseEnterAddress": "Please enter your address",
+  "pleaseEnterPhone": "Please enter your phone number",
+  "pleaseEnterProductName": "Please enter product name",
+  "pleaseEnterPrice": "Please enter price",
+  "pleaseEnterValidPrice": "Please enter a valid price",
+  "pleaseEnterStock": "Please enter stock quantity",
+  "pleaseEnterValidStock": "Please enter a valid stock quantity",
+
+  "dashboard": "Dashboard",
+  "quickActions": "Quick Actions",
+  "products": "Products",
+  "viewProducts": "View Products",
+  "recentOrders": "Recent Orders",
+  "totalOrders": "Total Orders",
+  "totalRevenue": "Total Revenue",
+  "pendingOrders": "Pending Orders",
+  "lowStockItems": "Low Stock Items",
+  "noProducts": "No products available",
+  "stockAlertSummary": "Stock Alert Summary",
+  "noLowStockItems": "No items need restocking at this time.",
+  "adminAccount": "Admin Account",
+  "appearance": "Appearance",
+  "about": "About",
+  "appVersion": "App Version",
+  "buildNumber": "Build Number",
+  "logout": "Logout",
+  "logoutConfirmation": "Are you sure you want to logout?"
+}
